@@ -21,6 +21,9 @@ I'm open to graduate software engineering roles, including work at sites across 
 | Vue.js and learning systems | [Exercise Book](https://github.com/Chikothe3rd/simple-learning-system) ([try it](https://exercise-book-chikoma.vercel.app)) |
 | JavaScript, HTML and CSS | [ASM Safety Register](https://github.com/Chikothe3rd/asm-safety-register), which works offline ([try it](https://asm-safety-register-chikoma.vercel.app)) |
 | Python and APIs | [Data Quality API](https://github.com/Chikothe3rd/data-quality-api) ([try it](https://data-quality-api-chikoma.vercel.app)) |
+| TypeScript and phone menus | [AmaniYield](https://github.com/Chikothe3rd/AmaniYield-), farm help on any phone ([try it](https://amani-yield-chikoma.vercel.app)) |
+| Command-line tools | [Smart Invoice Check](https://github.com/Chikothe3rd/ZRA-Smart-Invoice-Tax-Online-Pre-submission-Validator.), for whole folders of invoices |
+| Planning tools | [Hub Tracker](https://github.com/Chikothe3rd/zing-hub-tracker) ([try it](https://hub-tracker-chikoma.vercel.app)), [Network Planner](https://github.com/Chikothe3rd/bisl-website-) ([try it](https://bisl-concept-chikoma.vercel.app)) |
 | C, data structures and memory | [Library System](https://github.com/Chikothe3rd/library-system-c), [Farm Help USSD service](https://github.com/Chikothe3rd/ussd-farm-help-c) |
 | Java and IT support | [Equipment Tracker](https://github.com/Chikothe3rd/equipment-tracker-java) |
 
