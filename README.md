@@ -1,6 +1,6 @@
 <img src="career-log.svg" width="840" alt="Career log drawn as a drill core. 2026: BSc in Computing with Merit; IT Assistant at Quest Financial Services; usability tester on a small-scale mining system. 2025: IT and Communications Officer at Impact Hub Lusaka. 2024: technical support for the United Nations Youth Chapter. 2023: volunteer web developer at Law Bridge Zambia.">
 
-I'm a computing graduate in Lusaka, Zambia, and a licentiate member of ICTAZ. I like software that solves a problem I can go and look at: an invoice that gets rejected, a mine with no phone signal, a farmer with no data bundle.
+I'm a computing graduate in Lusaka, Zambia, and a licentiate member of ICTAZ. I like software that solves a problem I can go and look at: an invoice that gets rejected, a mine with no phone signal, a farmer with no data bundle and social community problems.
 
 I'm open to graduate software engineering roles, including work at sites across Zambia.
 
