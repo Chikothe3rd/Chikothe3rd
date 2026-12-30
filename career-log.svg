@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 442" role="img" aria-labelledby="t">
+<title id="t">Career log of Chikoma Sakala, drawn as a drill core from 2026 at the surface down to 2023</title>
+<style>
+text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1a2230 }
+.name { font-size: 30px; font-weight: 700 } .role { font-size: 18px; font-weight: 600 } .small { font-size: 15px; fill: #4c5866 } .rule { stroke: #aab3bc }
+.azurite { fill: #1d4fbf } .malachite { fill: #178a5b } .light { fill: #8fd0a8 } .rock { fill: #aab3bc }
+@media (prefers-color-scheme: dark) { text { fill: #eef2f6 } .small { fill: #b3bfcb } .rule { stroke: #56616d } .azurite { fill: #5b8cff } .malachite { fill: #35b57e } }
+</style>
+<text x="0" y="32" class="name">Chikoma Sakala, down the hole</text>
+<text x="0" y="56" class="small">Newest at the surface. Blue marks the work closest to mining and data.</text>
+<line x1="0" x2="840" y1="78" y2="78" class="rule"/><text x="0" y="102" class="role">2026</text>
+<path class="azurite" d="M70 78L134 78L134 132L70 140Z"/>
+<text x="158" y="102" class="role">BSc in Computing, with Merit</text><text x="158" y="123" class="small">Cavendish University Zambia, October</text>
+<path class="malachite" d="M70 140L134 132L134 198L70 190Z"/>
+<text x="158" y="160" class="role">IT Assistant</text><text x="158" y="181" class="small">Quest Financial Services, June to November</text>
+<path class="azurite" d="M70 190L134 198L134 248L70 256Z"/>
+<text x="158" y="218" class="role">Usability tester, small-scale mining system</text><text x="158" y="239" class="small">Impact Hub Lusaka with UNDP and the Ministry of Mines, February to April</text>
+<line x1="0" x2="840" y1="252" y2="252" class="rule"/><text x="0" y="276" class="role">2025</text>
+<path class="light" d="M70 256L134 248L134 314L70 306Z"/>
+<text x="158" y="276" class="role">IT and Communications Officer</text><text x="158" y="297" class="small">Impact Hub Lusaka. Helped design, test and launch its learning system</text>
+<line x1="0" x2="840" y1="310" y2="310" class="rule"/><text x="0" y="334" class="role">2024</text>
+<path class="rock" d="M70 306L134 314L134 364L70 372Z"/>
+<text x="158" y="334" class="role">Technical support, part-time</text><text x="158" y="355" class="small">United Nations Youth Chapter, Cavendish University</text>
+<line x1="0" x2="840" y1="368" y2="368" class="rule"/><text x="0" y="392" class="role">2023</text>
+<path class="malachite" d="M70 372L134 364L134 426L70 426Z"/>
+<text x="158" y="392" class="role">Web developer, volunteer</text><text x="158" y="413" class="small">Law Bridge Zambia</text>
+</svg>

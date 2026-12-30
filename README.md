@@ -1,25 +1,27 @@
-# Chikoma Sakala
+<img src="career-log.svg" width="840" alt="Career log drawn as a drill core. 2026: BSc in Computing with Merit; IT Assistant at Quest Financial Services; usability tester on a small-scale mining system. 2025: IT and Communications Officer at Impact Hub Lusaka. 2024: technical support for the United Nations Youth Chapter. 2023: volunteer web developer at Law Bridge Zambia.">
 
-I'm a computing graduate from Lusaka, Zambia. I build web applications for problems I see around me: tax filing, mining safety, telecom towers and campus food delivery.
+I'm a computing graduate in Lusaka, Zambia, and a licentiate member of ICTAZ. I like software that solves a problem I can go and look at: an invoice that gets rejected, a mine with no phone signal, a farmer with no data bundle.
 
-BSc Computing (Merit), Cavendish University Zambia, 2026. Licentiate member of ICTAZ. Open to graduate software engineering roles.
+I'm open to graduate software engineering roles, including work at sites across Zambia.
 
-## Mining and data
+## Start here
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Drillhole Explorer](https://github.com/Chikothe3rd/drillhole-explorer) ([live](https://drillhole-explorer-chikoma.vercel.app)) | Finds mistakes in exploration drilling data, plots each hole's true path and lists copper intercepts | JavaScript, SVG |
-| [ASM Safety Register](https://github.com/Chikothe3rd/asm-safety-register) ([live](https://asm-safety-register-chikoma.vercel.app)) | Safety inspections for small-scale mining sites that work without a signal | JavaScript, service worker |
-| [Data Quality API](https://github.com/Chikothe3rd/data-quality-api) ([live](https://data-quality-api-chikoma.vercel.app)) | Checks CSV files for missing values, duplicates, wrong types and outliers | Python, FastAPI |
+**[Drillhole Explorer](https://github.com/Chikothe3rd/drillhole-explorer)** checks mineral exploration data for mistakes and draws each drill hole's true path. [Try it](https://drillhole-explorer-chikoma.vercel.app).
 
-## Web applications
+**[Invoice Checker](https://github.com/Chikothe3rd/ZRA-SMARTX)** finds errors in tax invoices before they are filed. A university team project. [Try it](https://zra-smartx.vercel.app) with the sample file.
 
-| Project | What it does | Built with |
-| --- | --- | --- |
-| [Smart Invoice and Tax Validator](https://github.com/Chikothe3rd/ZRA-SMARTX) ([live](https://zra-smartx.vercel.app)) | Finds and fixes invoice errors before they reach the Zambia Revenue Authority | React, TypeScript |
-| [Smart Tower Monitoring](https://github.com/Chikothe3rd/InfraTowerUIP) | Live alerts, maps and fuel-theft detection for telecom towers. INFRATEL and UNZA iHub Hackathon entry | React, Node.js, PostgreSQL, Python |
-| [Campus Eats](https://github.com/Chikothe3rd/Cuz-Campus-Eats) | Food ordering for students, with buyer, vendor and runner dashboards | React, TypeScript, Supabase |
+**[InfraTower](https://github.com/Chikothe3rd/InfraTowerUIP)** shows power, fuel and security for telecom towers on one screen. An INFRATEL and UNZA iHub Hackathon entry. [Try it](https://infratower-chikoma.vercel.app).
 
-## Skills
+## What I work with, and where to see it
 
-JavaScript, TypeScript, React, Vue.js, Node.js, HTML, CSS, usability testing, Linux, network and security basics.
+| Skill | Project |
+| --- | --- |
+| React and TypeScript | [Invoice Checker](https://github.com/Chikothe3rd/ZRA-SMARTX), [Campus Eats](https://github.com/Chikothe3rd/Cuz-Campus-Eats) ([try it](https://campus-eats-chikoma.vercel.app)) |
+| Node.js and PostgreSQL | [InfraTower](https://github.com/Chikothe3rd/InfraTowerUIP) |
+| Vue.js and learning systems | [Exercise Book](https://github.com/Chikothe3rd/simple-learning-system) ([try it](https://exercise-book-chikoma.vercel.app)) |
+| JavaScript, HTML and CSS | [ASM Safety Register](https://github.com/Chikothe3rd/asm-safety-register), which works offline ([try it](https://asm-safety-register-chikoma.vercel.app)) |
+| Python and APIs | [Data Quality API](https://github.com/Chikothe3rd/data-quality-api) ([try it](https://data-quality-api-chikoma.vercel.app)) |
+| C, data structures and memory | [Library System](https://github.com/Chikothe3rd/library-system-c), [Farm Help USSD service](https://github.com/Chikothe3rd/ussd-farm-help-c) |
+| Java and IT support | [Equipment Tracker](https://github.com/Chikothe3rd/equipment-tracker-java) |
+
+Several of these were built with help from an AI assistant, and those READMEs say so.
