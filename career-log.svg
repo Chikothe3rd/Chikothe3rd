@@ -6,8 +6,8 @@ text { font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1a2
 .azurite { fill: #1d4fbf } .malachite { fill: #178a5b } .light { fill: #8fd0a8 } .rock { fill: #aab3bc }
 @media (prefers-color-scheme: dark) { text { fill: #eef2f6 } .small { fill: #b3bfcb } .rule { stroke: #56616d } .azurite { fill: #5b8cff } .malachite { fill: #35b57e } }
 </style>
-<text x="0" y="32" class="name">Chikoma Sakala, down the hole</text>
-<text x="0" y="56" class="small">Newest at the surface. Blue marks the work closest to mining and data.</text>
+<text x="0" y="32" class="name">Chikoma Sakala</text>
+<text x="0" y="56" class="small">My career as a drill log, newest at the surface. Blue marks the work closest to mining and data.</text>
 <line x1="0" x2="840" y1="78" y2="78" class="rule"/><text x="0" y="102" class="role">2026</text>
 <path class="azurite" d="M70 78L134 78L134 132L70 140Z"/>
 <text x="158" y="102" class="role">BSc in Computing, with Merit</text><text x="158" y="123" class="small">Cavendish University Zambia, October</text>

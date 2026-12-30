@@ -20,8 +20,8 @@ text {{ font-family: system-ui, -apple-system, "Segoe UI", sans-serif; fill: #1a
 .azurite {{ fill: #1d4fbf }} .malachite {{ fill: #178a5b }} .light {{ fill: #8fd0a8 }} .rock {{ fill: #aab3bc }}
 @media (prefers-color-scheme: dark) {{ text {{ fill: #eef2f6 }} .small {{ fill: #b3bfcb }} .rule {{ stroke: #56616d }} .azurite {{ fill: #5b8cff }} .malachite {{ fill: #35b57e }} }}
 </style>
-<text x="0" y="32" class="name">Chikoma Sakala, down the hole</text>
-<text x="0" y="56" class="small">Newest at the surface. Blue marks the work closest to mining and data.</text>''']
+<text x="0" y="32" class="name">Chikoma Sakala</text>
+<text x="0" y="56" class="small">My career as a drill log, newest at the surface. Blue marks the work closest to mining and data.</text>''']
 for i, (year, role, place, rock) in enumerate(LAYERS):
     y = TOP + i * ROW
     if i == 0 or LAYERS[i - 1][0] != year:
