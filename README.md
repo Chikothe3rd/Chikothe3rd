@@ -24,6 +24,7 @@ I'm open to graduate software engineering roles, including work at sites across 
 | TypeScript and phone menus | [AmaniYield](https://github.com/Chikothe3rd/AmaniYield-), farm help on any phone ([try it](https://amani-yield-chikoma.vercel.app)) |
 | Command-line tools | [Smart Invoice Check](https://github.com/Chikothe3rd/ZRA-Smart-Invoice-Tax-Online-Pre-submission-Validator.), for whole folders of invoices |
 | Planning tools | [Hub Tracker](https://github.com/Chikothe3rd/zing-hub-tracker) ([try it](https://hub-tracker-chikoma.vercel.app)), [Network Planner](https://github.com/Chikothe3rd/bisl-website-) ([try it](https://bisl-concept-chikoma.vercel.app)) |
+| C# and SQLite | [Vehicle Loan Records](https://github.com/Chikothe3rd/vehicle-loan-records), a Windows app for a lender |
 | Cyber security | [Lock Up](https://github.com/Chikothe3rd/sme-cyber-security), which finds break-in attempts and scam messages ([try it](https://sme-cyber-security-chikoma.vercel.app)) |
 | Mining and logistics | [Ore Road](https://github.com/Chikothe3rd/asm-mineral-transport), transport and markets for small-scale miners ([try it](https://asm-mineral-transport-chikoma.vercel.app)) |
 | Management systems | [School Management System](https://github.com/Chikothe3rd/school-management-system) ([try it](https://school-management-system-chikoma.vercel.app)), [Kantemba](https://github.com/Chikothe3rd/kantemba-shop-manager) for small shops ([try it](https://kantemba-shop-manager-chikoma.vercel.app)) |
