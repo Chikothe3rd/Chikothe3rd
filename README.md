@@ -24,6 +24,10 @@ I'm open to graduate software engineering roles, including work at sites across 
 | TypeScript and phone menus | [AmaniYield](https://github.com/Chikothe3rd/AmaniYield-), farm help on any phone ([try it](https://amani-yield-chikoma.vercel.app)) |
 | Command-line tools | [Smart Invoice Check](https://github.com/Chikothe3rd/ZRA-Smart-Invoice-Tax-Online-Pre-submission-Validator.), for whole folders of invoices |
 | Planning tools | [Hub Tracker](https://github.com/Chikothe3rd/zing-hub-tracker) ([try it](https://hub-tracker-chikoma.vercel.app)), [Network Planner](https://github.com/Chikothe3rd/bisl-website-) ([try it](https://bisl-concept-chikoma.vercel.app)) |
+| Cyber security | [Lock Up](https://github.com/Chikothe3rd/sme-cyber-security), which finds break-in attempts and scam messages ([try it](https://sme-cyber-security-chikoma.vercel.app)) |
+| Mining and logistics | [Ore Road](https://github.com/Chikothe3rd/asm-mineral-transport), transport and markets for small-scale miners ([try it](https://asm-mineral-transport-chikoma.vercel.app)) |
+| Management systems | [School Management System](https://github.com/Chikothe3rd/school-management-system) ([try it](https://school-management-system-chikoma.vercel.app)), [Kantemba](https://github.com/Chikothe3rd/kantemba-shop-manager) for small shops ([try it](https://kantemba-shop-manager-chikoma.vercel.app)) |
+| Public services and tax | [Zambia Services Guide](https://github.com/Chikothe3rd/zambia-services-guide) ([try it](https://zambia-services-guide-chikoma.vercel.app)) |
 | C, data structures and memory | [Library System](https://github.com/Chikothe3rd/library-system-c), [Farm Help USSD service](https://github.com/Chikothe3rd/ussd-farm-help-c) |
 | Java and IT support | [Equipment Tracker](https://github.com/Chikothe3rd/equipment-tracker-java) |
 
